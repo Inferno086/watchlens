@@ -1,0 +1,24 @@
+# --- Personal data: never commit these ---
+Takeout/
+takeout*/
+takeout*.zip
+takeout*.tgz
+*.zip
+*.tgz
+watch-history.*
+search-history.*
+subscriptions.csv
+MyActivity.*
+watchlens-report*.html
+watchlens-cache.json*
+stats.json
+.env
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "watchlens"
+version = "1.2.1"
+description = "Turn your YouTube Google Takeout export into a private, offline report. Built with Claude."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["youtube", "google-takeout", "watch-history", "privacy", "data-export"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+]
+
+[project.scripts]
+watchlens = "watchlens.cli:main"
+
+[tool.setuptools]
+packages = ["watchlens"]
